@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+<properties>
+<property name="basePath">./logs</property>
+</properties>
+
+  <Appenders>
+    <Console name="CONSOLE" target="SYSTEM_OUT">
+      <PatternLayout pattern="%p - %m%n"/>
+    </Console>
+    <RollingFile name="File" fileName="${basePath}/automation.log" filePattern="${basePath}/automation-%d{yyyy-MM-dd}.log">
+    	<PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    	<SizeBasedTriggeringPolicy size="50000"/>
+    </RollingFile>
+  </Appenders>
+  <Loggers>
+    <Root level="INFO">
+      <!--<AppenderRef ref="CONSOLE" level="WARN"/> -->
+      <AppenderRef ref="File"/>
+    </Root>
+    <Logger name="org.example" level="DEBUG">
+      <AppenderRef ref="DEBUG_LOG"/>
+    </Logger>
+  </Loggers>
+</Configuration>

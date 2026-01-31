@@ -1,0 +1,137 @@
+13:28:42.313 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.329 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.331 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.331 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.332 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.332 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.334 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.335 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.336 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.340 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.341 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.343 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.344 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+13:28:42.346 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.346 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.346 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:28:42.346 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:28:42.363 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\AppData\Local\Temp\testng-eclipse-465358008\testng-customsuite.xml
+
+13:28:42.407 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 10 ms.
+13:28:49.205 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:28:55.282 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@6fd1660: 705 ms
+13:28:55.288 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@20095ab4: 5 ms
+13:28:55.320 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@676ff3b0: 32 ms
+13:28:55.348 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@15bc339: 27 ms
+13:28:55.366 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@9a2ec9b: 17 ms
+13:28:55.366 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@58112bc4: 0 ms
+13:32:37.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+13:32:37.417 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+13:32:37.420 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.420 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.422 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.422 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.423 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.424 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.435 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+13:32:37.459 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 23 ms.
+13:32:37.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+13:32:37.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.465 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.466 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.470 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.471 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.471 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.480 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.480 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.481 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.481 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.484 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.486 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.488 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:32:37.489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:32:37.518 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\AppData\Local\Temp\testng-eclipse-92685752\testng-customsuite.xml
+
+13:32:37.584 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 18 ms.
+13:32:45.622 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:32:52.768 [main] ERROR testClass.TC001_AccountRegisterTest - test failed
+13:32:53.831 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4ed38226: 438 ms
+13:32:53.877 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@705f83a7: 45 ms
+13:32:53.900 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6fc3e1a4: 22 ms
+13:32:53.928 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5a67e962: 27 ms
+13:32:53.945 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@29c2c826: 17 ms
+13:32:53.946 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3350ebdd: 0 ms
+13:52:24.269 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+13:52:34.218 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:54:22.084 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+13:54:33.230 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:54:41.820 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:54:41.821 [main] ERROR testClass.TC001_AccountRegisterTest - test failed
+13:55:19.263 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+13:55:33.535 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:55:58.554 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:57:23.962 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+13:57:53.355 [TestNG-tests-2] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:58:07.511 [TestNG-tests-1] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:59:37.578 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+13:59:52.036 [TestNG-tests-1] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+13:59:52.984 [TestNG-tests-2] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:04:14.770 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+14:04:25.585 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:04:46.768 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:08:28.134 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+14:08:37.297 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:08:52.010 [main] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:10:01.487 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+14:10:09.903 [TestNG-tests-1] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:10:11.583 [TestNG-tests-2] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+14:58:19.537 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:00:33.100 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:05:46.405 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:08:22.888 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:11:35.368 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:11:49.995 [TestNG-tests-2] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+15:11:53.093 [TestNG-tests-1] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+15:12:01.990 [TestNG-tests-2] ERROR testClass.TC001_AccountRegisterTest - test failed
+15:12:03.514 [TestNG-tests-1] ERROR testClass.TC001_AccountRegisterTest - test failed
+15:14:06.226 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Radhika\Documents\AutomationFolder\AutomationFramework\crossBrowserTesting.xml
+
+15:14:20.109 [TestNG-tests-1] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
+15:14:22.620 [TestNG-tests-2] INFO  testClass.TC001_AccountRegisterTest - ****************Starting test case TC001 *****************
